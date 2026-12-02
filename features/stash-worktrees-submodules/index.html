@@ -1810,6 +1810,13 @@ one that is currently open.</p>
 repository's common directory and always listed first. Opening a linked worktree
 resolves the same set, because every lookup goes through the common directory rather
 than the worktree's own gitdir.</p>
+<p><strong>Each row says what is uncommitted in it</strong>, as the marks the Changes list uses —
+<code>+</code> added, <code>~</code> modified, <code>−</code> deleted and <code>?</code> untracked, each in its status colour and
+only where there is something to count — or <code>clean</code>. A row shows neither until it has
+been measured, so an unmeasured checkout is never called clean. The counts are read
+after the list appears, a few worktrees at a time, and read again whenever the list
+refreshes; opening the tab is what asks, so a repository with a dozen big checkouts
+costs nothing until somebody looks.</p>
 <h2 id="submodules">Submodules<a class="headerlink" href="#submodules" title="Permanent link">&para;</a></h2>
 <p>The full lifecycle: add, init, update, sync, set-url, deinit, and "open this as a
 repository" — the last being the cheapest useful thing here.</p>

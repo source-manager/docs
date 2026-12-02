@@ -1962,6 +1962,12 @@ existing merge, or the existing rebase. A second merge would be a second set of 
 to conflicts, fast-forwards and <code>merge.ff</code>, and the two would disagree the first time one
 of them was fixed. A normal merge still <strong>stops</strong>, and a pull that stopped is reported as
 a success: the index is written and the Conflicts surface finishes it.</p>
+<p><strong>Autostash.</strong> A pull or a rebase over uncommitted work refuses. With <strong>Autostash</strong> on
+in Settings (off by default), or ticked for one pull in Pull's caret menu, the work —
+untracked files included — is stashed before anything is written and put back afterwards:
+<em>applied, then dropped</em>, never popped. If putting it back conflicts, or the merge a pull
+started has stopped, the stash is <strong>kept</strong> and the toast says so, so the only intact copy
+of the work is never the marked-up file. The caret's tick is spent by the pull it was for.</p>
 <p>An unrecognised stored strategy reads as <code>ff-only</code>, so a hand-edited typo declines instead
 of picking the destructive one.</p>
 <h2 id="clone">Clone<a class="headerlink" href="#clone" title="Permanent link">&para;</a></h2>

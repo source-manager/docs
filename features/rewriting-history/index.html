@@ -1832,9 +1832,12 @@ row was a pick.</p>
 <li><strong>Every commit is a pick</strong>, whatever the Rebase surface's mode chip says — that
   control is not on screen here, and a plan seeded by Autosquash would fold your
   <code>fixup!</code> commits because of a setting you cannot see.</li>
-<li><strong>Nothing is autostashed.</strong> A dirty working tree is refused in words that name what
-  to do; stashing your working tree, untracked files included, because a row was
-  pressed is not a default this route gets to take.</li>
+<li><strong>Nothing is autostashed unless you turned it on.</strong> A dirty working tree is refused in
+  words that name what to do — commit or stash, tick Autostash on the Rebase page, or
+  turn on <strong>Autostash</strong> in Settings, which this route (having no tick of its own)
+  follows. Stashing your working tree, untracked files included, because a row was
+  pressed is not a default this route gets to take, so the setting is off until you
+  choose it.</li>
 <li><strong>The plan is kept on that refusal</strong>, so the Rebase tab is one press away with the
   plan already loaded, and its Apply honours the autostash tick.</li>
 <li><strong>Nothing is navigated to, on either outcome.</strong> A replay that worked has rewritten
